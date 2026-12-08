@@ -3,20 +3,22 @@ A structured, self-directed study of Git, version control systems and GitHub, co
 
 ## Learning Methodology
 
+```text
 Read the textbook (Pro Git)
-        ↓
+             ↓
 Identify essential concepts
-        ↓
+             ↓
 Understand the underlying problem
-        ↓
+             ↓
 Write notes in my own words
-        ↓
+             ↓
 Practise in Terminal
-        ↓
+             ↓
 Apply knowledge to Python projects
-        ↓
+             ↓
 Answer interview questions
-        ↓
+             ↓
 Assess myself without assistance
-        ↓
+             ↓
 Move to the next chapter
+```
