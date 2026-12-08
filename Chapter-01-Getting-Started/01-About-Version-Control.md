@@ -628,6 +628,11 @@ Developers can work independently, record changes locally, and synchronize their
 
 Git is an example of a Distributed Version Control System.
 
+### Distributed version control diagram
+
+<img width="1413" height="1692" alt="image" src="https://github.com/user-attachments/assets/c2e785bb-1fb0-4318-8a64-95dde397b873" />
+
+
 
 
 
