@@ -195,4 +195,197 @@ The local disk stores the information.
 
 
 
+## Centralized Version Control Systems (CVCS)
+
+### What is a Centralized Version Control System?
+
+A Centralized Version Control System is a version control system that maintains versioned files and their revision history on a single central server.
+
+Multiple developers can connect to this server to access, modify, and submit changes to project files.
+
+### Why Was CVCS Developed?
+
+Local Version Control Systems maintain revision history on individual computers.
+
+This makes collaboration between developers working on different computers difficult.
+
+CVCS was developed to solve this collaboration problem by introducing a shared central server.
+
+### Examples of Centralized Version Control Systems
+
+- CVS (Concurrent Versions System)
+- SVN (Subversion)
+- Perforce
+
+### Architecture of CVCS
+
+```text
+           Central Server
+        ┌───────────────────┐
+        │ Version Database  │
+        │                   │
+        │ Version 3         │
+        │ Version 2         │
+        │ Version 1         │
+        └─────────┬─────────┘
+                  │
+        ┌─────────┼─────────┐
+        ↕         ↕         ↕
+   Developer A  Developer B  Developer C
+   Computer A   Computer B   Computer C
+```
+
+The central server maintains the project's revision history.
+
+Developers access and submit changes through their individual computers.
+
+### What is a Server?
+
+A server is a computer or software system that provides resources or services to other computers.
+
+In CVCS, the central server provides access to versioned files and their revision history.
+
+### What is a Client?
+
+A client is a computer or application that communicates with a server to access its resources or services.
+
+In CVCS, developers use clients to retrieve and submit project files.
+
+### What is Checking Out?
+
+Checking out refers to retrieving files from the central repository into a local working area.
+
+Developers can then work on those files on their individual computers.
+
+### What is Checking In?
+
+Checking in refers to submitting changes to the central repository so that they become part of the recorded revision history.
+
+### How Does CVCS Work?
+
+```text
+Developer connects to the central server
+                 ↓
+Checks out project files
+                 ↓
+Modifies files on the local computer
+                 ↓
+Checks in the modified files
+                 ↓
+Central repository records the changes
+                 ↓
+Other developers can retrieve the changes
+```
+
+### Practical Example
+
+Imagine three developers working on a Python application.
+
+Developer A works on the login system.
+
+Developer B works on the payment system.
+
+Developer C works on the reporting system.
+
+All three developers use the same central repository
+to retrieve and submit their work.
+
+This allows them to collaborate on the same project
+while working on different computers.
+
+### Advantages of Centralized Version Control
+
+- Supports collaboration between multiple developers.
+- Maintains a shared project revision history.
+- Improves visibility into other developers' changes.
+- Provides centralized administrative control.
+- Allows administrators to manage user permissions.
+- Simplifies repository administration.
+- Reduces the need to manage separate revision databases
+  on every developer's computer.
+
+### Disadvantages of Centralized Version Control
+
+- Introduces a single point of failure.
+- Depends on the availability of the central server.
+- Developers cannot submit versioned changes to the
+  central repository when the server is unavailable.
+- Collaboration through the repository is interrupted
+  during server outages.
+- Disk corruption can destroy the project's revision
+  history if proper backups are unavailable.
+
+### What is a Single Point of Failure (SPOF)?
+
+A Single Point of Failure is a component whose failure
+can prevent an entire system or an essential part of
+that system from functioning.
+
+In CVCS, the central server represents a single point
+of failure for shared version control operations.
+
+### What Happens When the Central Server Fails?
+
+```text
+Central Server Failure
+          ↓
+Central repository becomes unavailable
+          ↓
+Developers cannot check in changes
+          ↓
+Developers cannot retrieve new revisions
+          ↓
+Version control collaboration is interrupted
+```
+
+Developers may still edit files already available on
+their local computers, but they cannot record changes
+in the unavailable central repository.
+
+### What Happens When the Central Disk Becomes Corrupted?
+
+```text
+Central Disk Corruption
+          ↓
+Revision database becomes damaged
+          ↓
+No proper backup available
+          ↓
+Project revision history may be lost
+          ↓
+Only locally available file versions may remain
+```
+
+### LVCS vs CVCS
+
+| Feature | LVCS | CVCS |
+|---|---|---|
+| Full name | Local Version Control System | Centralized Version Control System |
+| Storage | Local computer | Central server |
+| Collaboration | Limited | Supported |
+| Administration | Individual computers | Centralized |
+| Revision history | Local archive | Central repository |
+| Network dependency | Not required | Required for remote repository access |
+| Failure risk | Local disk failure | Central server or disk failure |
+| Examples | RCS | CVS, SVN, Perforce |
+
+### Key Takeaway
+
+Centralized Version Control Systems solve the
+collaboration limitations of Local Version Control
+Systems by introducing a shared central repository.
+
+However, storing the complete revision history in
+one central location introduces a single point
+of failure.
+
+This limitation helps explain why Distributed Version
+Control Systems were later developed.
+
+### Centralized version control diagram
+
+<img width="1182" height="822" alt="image" src="https://github.com/user-attachments/assets/b51f2bde-4b5f-42d5-aaf5-49081e7e95a2" />
+
+
+
 
