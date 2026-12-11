@@ -779,6 +779,9 @@ This reduces unnecessary data duplication and improves storage efficiency.
 
 The diagram represents file history as a sequence of individual file modifications.
 
+<img width="640" height="274" alt="image" src="https://github.com/user-attachments/assets/12ff0f5e-638e-4f52-820a-aabb5aa1aa8c" />
+
+
 ### Understanding Figure 5 — Snapshot-Based Model
 
 | Version | File A | File B | File C |
@@ -792,6 +795,9 @@ The diagram represents file history as a sequence of individual file modificatio
 Solid boxes represent newly recorded file content.
 
 Dotted boxes represent references to previously stored identical file content.
+
+<img width="640" height="260" alt="image" src="https://github.com/user-attachments/assets/92bc6042-3d9d-48bb-a1f8-8454cd28ae99" />
+
 
 ### Git Snapshot Workflow
 
