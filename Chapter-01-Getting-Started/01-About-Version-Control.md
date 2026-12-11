@@ -633,6 +633,97 @@ Git is an example of a Distributed Version Control System.
 <img width="1413" height="1692" alt="image" src="https://github.com/user-attachments/assets/c2e785bb-1fb0-4318-8a64-95dde397b873" />
 
 
+# Chapter 1.2 — What is Git?
+
+## What is Git?
+
+Git is a Distributed Version Control System that tracks and manages changes to project files over time.
+
+Git differs from many traditional version control systems in how it conceptually represents and manages data.
+
+Understanding Git's underlying data model is important for using Git effectively.
+
+## Snapshots, Not Differences
+
+### What is Delta-Based Version Control?
+
+Delta-based version control is an approach that represents file history through the differences between file revisions.
+
+A delta represents the changes between two versions of a file.
+
+Traditional version control systems such as CVS, Subversion, and Perforce are conceptually described in Pro Git using this file-based change model.
+
+### Delta-Based Data Model
+
+```text
+Original File
+      ↓
+Revision Difference
+      ↓
+Updated File
+      ↓
+Revision Difference
+      ↓
+Another File Version
+```
+
+### What is Snapshot-Based Version Control?
+
+Git conceptually represents its recorded history as a collection of project snapshots.
+
+A snapshot represents the recorded state of a project at a particular point in its history.
+
+When a commit is created, Git records a snapshot based on the staged contents.
+
+### Snapshot-Based Data Model
+
+```text
+Project State 1
+      ↓
+Snapshot 1
+      ↓
+Project State 2
+      ↓
+Snapshot 2
+      ↓
+Project State 3
+      ↓
+Snapshot 3
+```
+
+### How Git Handles Unchanged Files
+
+Git does not need to store another identical copy of a file every time a commit is created.
+
+When file content remains unchanged, Git can reuse the previously stored content.
+
+This reduces unnecessary data duplication.
+
+### Delta-Based vs Snapshot-Based Version Control
+
+| Feature | Delta-Based Model | Snapshot-Based Model |
+|---|---|---|
+| Primary concept | Revision differences | Project snapshots |
+| Historical representation | File-based changes | Recorded project states |
+| Data organization | Files and their changes | Snapshots and content references |
+| Example | RCS | Git |
+
+### Important Technical Note
+
+Git conceptually uses snapshots to represent project history.
+
+However, Git may use delta compression internally to improve storage efficiency.
+
+The conceptual data model and the physical storage mechanism are not necessarily the same.
+
+### Key Takeaway
+
+Traditional delta-based version control focuses on the changes made to individual files over time.
+
+Git conceptually focuses on snapshots of the recorded project state over time.
+
+
+
 
 
 
